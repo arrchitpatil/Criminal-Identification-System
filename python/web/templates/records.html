@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row" style="margin-bottom:16px">
+  <input id="q" placeholder="Search name, case no, alias or city" style="max-width:360px">
+  <select id="statusFilter" style="max-width:210px"><option value="">All statuses</option>{% for s in statuses %}<option>{{ s }}</option>{% endfor %}</select>
+  <span class="spacer"></span>
+  {% if can_edit %}<button class="btn primary" id="newBtn">+ New record</button>{% endif %}
+</div>
+<div class="split">
+  <div class="card"><h2>Records</h2>
+    <div class="scroll"><table><thead><tr><th>CASE</th><th>NAME</th><th>CITY</th><th>STATUS</th><th>RISK</th><th>FACES</th></tr></thead><tbody id="rows"></tbody></table></div>
+  </div>
+  <div class="card" id="detail"><div class="empty">Select a record</div></div>
+</div>
+
+<dialog id="recDlg"><form method="dialog" id="recForm">
+  <h2 id="recTitle">New criminal record</h2>
+  <div class="fgrid">
+    <div><label>Case number *</label><input name="case_no" maxlength="30"><div class="err" data-err="case_no"></div></div>
+    <div><label>Full name *</label><input name="full_name" maxlength="120"><div class="err" data-err="full_name"></div></div>
+    <div><label>Alias</label><input name="alias" maxlength="120"></div>
+    <div><label>Gender</label><select name="gender">{% for g in genders %}<option>{{ g }}</option>{% endfor %}</select></div>
+    <div><label>Date of birth</label><input name="dob" type="date"><div class="err" data-err="dob"></div></div>
+    <div><label>Height (cm)</label><input name="height_cm" type="number" min="30" max="260"><div class="err" data-err="height_cm"></div></div>
+    <div><label>City</label><input name="city" maxlength="80"></div>
+    <div><label>State</label><input name="state" maxlength="80"></div>
+    <div class="full"><label>Address</label><input name="address" maxlength="255"></div>
+    <div><label>Status</label><select name="status">{% for s in statuses %}<option>{{ s }}</option>{% endfor %}</select></div>
+    <div><label>Risk level</label><select name="risk_level">{% for r in risks %}<option>{{ r }}</option>{% endfor %}</select></div>
+    <div class="full"><label>Notes</label><textarea name="notes" rows="3" maxlength="5000"></textarea></div>
+  </div>
+  <div class="dlg-actions"><button type="button" class="btn" data-close>Cancel</button><button class="btn primary" id="recSave">Save</button></div>
+</form></dialog>
+
+<dialog id="crimeDlg"><form method="dialog" id="crimeForm">
+  <h2>Add offence</h2>
+  <label>Crime type *</label><input name="crime_type" list="typeList" maxlength="80"><datalist id="typeList"></datalist><div class="err" data-err="crime_type"></div>
+  <div class="fgrid"><div><label>FIR number</label><input name="fir_no" maxlength="40"></div><div><label>Date</label><input name="occurred_on" type="date"><div class="err" data-err="occurred_on"></div></div>
+  <div><label>City</label><input name="city" maxlength="80"></div><div><label>State</label><input name="state" maxlength="80"></div></div>
+  <label>Description</label><textarea name="description" rows="3" maxlength="2000"></textarea>
+  <div class="dlg-actions"><button type="button" class="btn" data-close>Cancel</button><button class="btn primary">Add</button></div>
+</form></dialog>
+
+<dialog id="camDlg"><div class="dlg">
+  <h2>Enroll by camera</h2><div class="t-muted">Face the camera, keep one face in view, and capture several photos (slightly different angles help).</div>
+  <div class="stage" style="margin:14px 0"><video id="camVideo" autoplay playsinline muted></video></div>
+  <div class="row"><select id="camSelect" style="max-width:260px"></select><span class="spacer"></span><span id="camCount" class="t-muted">0 captured</span></div>
+  <div class="dlg-actions"><button class="btn" id="camClose">Close</button><button class="btn primary" id="camShot">Capture photo</button></div>
+</div></dialog>
+<input type="file" id="photoInput" accept="image/*" multiple hidden>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/records.js') }}"></script>{% endblock %}

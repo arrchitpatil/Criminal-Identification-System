@@ -1,0 +1,526 @@
+state,district,crime_type,cases,lat,lng
+Maharashtra,Ahmednagar,Rape,653,19.09,74.75
+Maharashtra,Ahmednagar,Dowry Deaths,91,19.09,74.75
+Maharashtra,Ahmednagar,Counterfeiting,82,19.09,74.75
+Maharashtra,Ahmednagar,Cheating,2023,19.09,74.75
+Maharashtra,Ahmednagar,Riots,4742,19.09,74.75
+Maharashtra,Ahmednagar,Auto Theft,4476,19.09,74.75
+Maharashtra,Ahmednagar,Burglary,5248,19.09,74.75
+Maharashtra,Ahmednagar,Kidnapping and Abduction Of Women and Girls,354,19.09,74.75
+Maharashtra,Ahmednagar,Theft,14405,19.09,74.75
+Maharashtra,Ahmednagar,Robbery,1543,19.09,74.75
+Maharashtra,Ahmednagar,Kidnapping & Abduction,514,19.09,74.75
+Maharashtra,Ahmednagar,Dacoity,477,19.09,74.75
+Maharashtra,Ahmednagar,Murder,1210,19.09,74.75
+Maharashtra,Ahmednagar,Other Rape,653,19.09,74.75
+Maharashtra,Ahmednagar,Attempt To Murder,815,19.09,74.75
+Maharashtra,Akola,Rape,299,20.72,77.05
+Maharashtra,Akola,Dowry Deaths,74,20.72,77.05
+Maharashtra,Akola,Counterfeiting,107,20.72,77.05
+Maharashtra,Akola,Cheating,1023,20.72,77.05
+Maharashtra,Akola,Riots,1513,20.72,77.05
+Maharashtra,Akola,Auto Theft,1506,20.72,77.05
+Maharashtra,Akola,Burglary,3351,20.72,77.05
+Maharashtra,Akola,Kidnapping and Abduction Of Women and Girls,281,20.72,77.05
+Maharashtra,Akola,Theft,10762,20.72,77.05
+Maharashtra,Akola,Robbery,658,20.72,77.05
+Maharashtra,Akola,Kidnapping & Abduction,312,20.72,77.05
+Maharashtra,Akola,Dacoity,113,20.72,77.05
+Maharashtra,Akola,Murder,588,20.72,77.05
+Maharashtra,Akola,Other Rape,299,20.72,77.05
+Maharashtra,Akola,Attempt To Murder,576,20.72,77.05
+Maharashtra,Amravati,Rape,878,20.95,77.78
+Maharashtra,Amravati,Dowry Deaths,99,20.95,77.78
+Maharashtra,Amravati,Counterfeiting,74,20.95,77.78
+Maharashtra,Amravati,Cheating,1126,20.95,77.78
+Maharashtra,Amravati,Riots,2208,20.95,77.78
+Maharashtra,Amravati,Auto Theft,2747,20.95,77.78
+Maharashtra,Amravati,Burglary,6144,20.95,77.78
+Maharashtra,Amravati,Kidnapping and Abduction Of Women and Girls,450,20.95,77.78
+Maharashtra,Amravati,Theft,20443,20.95,77.78
+Maharashtra,Amravati,Robbery,867,20.95,77.78
+Maharashtra,Amravati,Kidnapping & Abduction,503,20.95,77.78
+Maharashtra,Amravati,Dacoity,153,20.95,77.78
+Maharashtra,Amravati,Murder,1066,20.95,77.78
+Maharashtra,Amravati,Other Rape,878,20.95,77.78
+Maharashtra,Amravati,Attempt To Murder,737,20.95,77.78
+Maharashtra,Aurangabad,Rape,415,19.86,75.29
+Maharashtra,Aurangabad,Dowry Deaths,394,19.86,75.29
+Maharashtra,Aurangabad,Counterfeiting,40,19.86,75.29
+Maharashtra,Aurangabad,Cheating,2247,19.86,75.29
+Maharashtra,Aurangabad,Riots,4333,19.86,75.29
+Maharashtra,Aurangabad,Auto Theft,4649,19.86,75.29
+Maharashtra,Aurangabad,Burglary,5154,19.86,75.29
+Maharashtra,Aurangabad,Kidnapping and Abduction Of Women and Girls,313,19.86,75.29
+Maharashtra,Aurangabad,Theft,13746,19.86,75.29
+Maharashtra,Aurangabad,Robbery,1453,19.86,75.29
+Maharashtra,Aurangabad,Kidnapping & Abduction,440,19.86,75.29
+Maharashtra,Aurangabad,Dacoity,334,19.86,75.29
+Maharashtra,Aurangabad,Murder,1058,19.86,75.29
+Maharashtra,Aurangabad,Other Rape,415,19.86,75.29
+Maharashtra,Aurangabad,Attempt To Murder,851,19.86,75.29
+Maharashtra,Beed,Rape,322,19.04016516,75.75318928
+Maharashtra,Beed,Dowry Deaths,112,19.04016516,75.75318928
+Maharashtra,Beed,Counterfeiting,16,19.04016516,75.75318928
+Maharashtra,Beed,Cheating,925,19.04016516,75.75318928
+Maharashtra,Beed,Riots,4587,19.04016516,75.75318928
+Maharashtra,Beed,Auto Theft,1699,19.04016516,75.75318928
+Maharashtra,Beed,Burglary,3577,19.04016516,75.75318928
+Maharashtra,Beed,Kidnapping and Abduction Of Women and Girls,259,19.04016516,75.75318928
+Maharashtra,Beed,Theft,7119,19.04016516,75.75318928
+Maharashtra,Beed,Robbery,914,19.04016516,75.75318928
+Maharashtra,Beed,Kidnapping & Abduction,419,19.04016516,75.75318928
+Maharashtra,Beed,Dacoity,391,19.04016516,75.75318928
+Maharashtra,Beed,Murder,832,19.04016516,75.75318928
+Maharashtra,Beed,Other Rape,322,19.04016516,75.75318928
+Maharashtra,Beed,Attempt To Murder,643,19.04016516,75.75318928
+Maharashtra,Bhandara,Rape,338,21.16,79.65
+Maharashtra,Bhandara,Dowry Deaths,36,21.16,79.65
+Maharashtra,Bhandara,Counterfeiting,46,21.16,79.65
+Maharashtra,Bhandara,Cheating,437,21.16,79.65
+Maharashtra,Bhandara,Riots,774,21.16,79.65
+Maharashtra,Bhandara,Auto Theft,672,21.16,79.65
+Maharashtra,Bhandara,Burglary,2315,21.16,79.65
+Maharashtra,Bhandara,Kidnapping and Abduction Of Women and Girls,121,21.16,79.65
+Maharashtra,Bhandara,Theft,5526,21.16,79.65
+Maharashtra,Bhandara,Robbery,198,21.16,79.65
+Maharashtra,Bhandara,Kidnapping & Abduction,146,21.16,79.65
+Maharashtra,Bhandara,Dacoity,28,21.16,79.65
+Maharashtra,Bhandara,Murder,343,21.16,79.65
+Maharashtra,Bhandara,Other Rape,338,21.16,79.65
+Maharashtra,Bhandara,Attempt To Murder,147,21.16,79.65
+Maharashtra,Buldhana,Rape,381,20.54,76.19
+Maharashtra,Buldhana,Dowry Deaths,320,20.54,76.19
+Maharashtra,Buldhana,Counterfeiting,52,20.54,76.19
+Maharashtra,Buldhana,Cheating,960,20.54,76.19
+Maharashtra,Buldhana,Riots,2432,20.54,76.19
+Maharashtra,Buldhana,Auto Theft,1323,20.54,76.19
+Maharashtra,Buldhana,Burglary,2541,20.54,76.19
+Maharashtra,Buldhana,Kidnapping and Abduction Of Women and Girls,223,20.54,76.19
+Maharashtra,Buldhana,Theft,8596,20.54,76.19
+Maharashtra,Buldhana,Robbery,415,20.54,76.19
+Maharashtra,Buldhana,Kidnapping & Abduction,269,20.54,76.19
+Maharashtra,Buldhana,Dacoity,170,20.54,76.19
+Maharashtra,Buldhana,Murder,635,20.54,76.19
+Maharashtra,Buldhana,Other Rape,381,20.54,76.19
+Maharashtra,Buldhana,Attempt To Murder,535,20.54,76.19
+Maharashtra,Chandrapur,Rape,469,22.28,79.67
+Maharashtra,Chandrapur,Dowry Deaths,62,22.28,79.67
+Maharashtra,Chandrapur,Counterfeiting,38,22.28,79.67
+Maharashtra,Chandrapur,Cheating,713,22.28,79.67
+Maharashtra,Chandrapur,Riots,1383,22.28,79.67
+Maharashtra,Chandrapur,Auto Theft,1394,22.28,79.67
+Maharashtra,Chandrapur,Burglary,3480,22.28,79.67
+Maharashtra,Chandrapur,Kidnapping and Abduction Of Women and Girls,219,22.28,79.67
+Maharashtra,Chandrapur,Theft,8285,22.28,79.67
+Maharashtra,Chandrapur,Robbery,379,22.28,79.67
+Maharashtra,Chandrapur,Kidnapping & Abduction,262,22.28,79.67
+Maharashtra,Chandrapur,Dacoity,80,22.28,79.67
+Maharashtra,Chandrapur,Murder,613,22.28,79.67
+Maharashtra,Chandrapur,Other Rape,469,22.28,79.67
+Maharashtra,Chandrapur,Attempt To Murder,327,22.28,79.67
+Maharashtra,Dhule,Rape,178,20.9,74.8
+Maharashtra,Dhule,Dowry Deaths,66,20.9,74.8
+Maharashtra,Dhule,Counterfeiting,19,20.9,74.8
+Maharashtra,Dhule,Cheating,777,20.9,74.8
+Maharashtra,Dhule,Riots,1678,20.9,74.8
+Maharashtra,Dhule,Auto Theft,1118,20.9,74.8
+Maharashtra,Dhule,Burglary,1675,20.9,74.8
+Maharashtra,Dhule,Kidnapping and Abduction Of Women and Girls,114,20.9,74.8
+Maharashtra,Dhule,Theft,4158,20.9,74.8
+Maharashtra,Dhule,Robbery,290,20.9,74.8
+Maharashtra,Dhule,Kidnapping & Abduction,122,20.9,74.8
+Maharashtra,Dhule,Dacoity,247,20.9,74.8
+Maharashtra,Dhule,Murder,538,20.9,74.8
+Maharashtra,Dhule,Other Rape,178,20.9,74.8
+Maharashtra,Dhule,Attempt To Murder,363,20.9,74.8
+Maharashtra,Gadchiroli,Rape,245,20.17,79.98
+Maharashtra,Gadchiroli,Dowry Deaths,14,20.17,79.98
+Maharashtra,Gadchiroli,Counterfeiting,13,20.17,79.98
+Maharashtra,Gadchiroli,Cheating,144,20.17,79.98
+Maharashtra,Gadchiroli,Riots,317,20.17,79.98
+Maharashtra,Gadchiroli,Auto Theft,207,20.17,79.98
+Maharashtra,Gadchiroli,Burglary,1161,20.17,79.98
+Maharashtra,Gadchiroli,Kidnapping and Abduction Of Women and Girls,95,20.17,79.98
+Maharashtra,Gadchiroli,Theft,1606,20.17,79.98
+Maharashtra,Gadchiroli,Robbery,123,20.17,79.98
+Maharashtra,Gadchiroli,Kidnapping & Abduction,116,20.17,79.98
+Maharashtra,Gadchiroli,Dacoity,104,20.17,79.98
+Maharashtra,Gadchiroli,Murder,694,20.17,79.98
+Maharashtra,Gadchiroli,Other Rape,245,20.17,79.98
+Maharashtra,Gadchiroli,Attempt To Murder,482,20.17,79.98
+Maharashtra,Gondia,Rape,348,21.49,80.13
+Maharashtra,Gondia,Dowry Deaths,35,21.49,80.13
+Maharashtra,Gondia,Counterfeiting,44,21.49,80.13
+Maharashtra,Gondia,Cheating,386,21.49,80.13
+Maharashtra,Gondia,Riots,495,21.49,80.13
+Maharashtra,Gondia,Auto Theft,631,21.49,80.13
+Maharashtra,Gondia,Burglary,2278,21.49,80.13
+Maharashtra,Gondia,Kidnapping and Abduction Of Women and Girls,197,21.49,80.13
+Maharashtra,Gondia,Theft,4000,21.49,80.13
+Maharashtra,Gondia,Robbery,207,21.49,80.13
+Maharashtra,Gondia,Kidnapping & Abduction,210,21.49,80.13
+Maharashtra,Gondia,Dacoity,67,21.49,80.13
+Maharashtra,Gondia,Murder,432,21.49,80.13
+Maharashtra,Gondia,Other Rape,348,21.49,80.13
+Maharashtra,Gondia,Attempt To Murder,207,21.49,80.13
+Maharashtra,Hingoli,Rape,175,19.73,77.13
+Maharashtra,Hingoli,Dowry Deaths,40,19.73,77.13
+Maharashtra,Hingoli,Counterfeiting,8,19.73,77.13
+Maharashtra,Hingoli,Cheating,396,19.73,77.13
+Maharashtra,Hingoli,Riots,1381,19.73,77.13
+Maharashtra,Hingoli,Auto Theft,353,19.73,77.13
+Maharashtra,Hingoli,Burglary,1136,19.73,77.13
+Maharashtra,Hingoli,Kidnapping and Abduction Of Women and Girls,101,19.73,77.13
+Maharashtra,Hingoli,Theft,2200,19.73,77.13
+Maharashtra,Hingoli,Robbery,391,19.73,77.13
+Maharashtra,Hingoli,Kidnapping & Abduction,127,19.73,77.13
+Maharashtra,Hingoli,Dacoity,83,19.73,77.13
+Maharashtra,Hingoli,Murder,430,19.73,77.13
+Maharashtra,Hingoli,Other Rape,175,19.73,77.13
+Maharashtra,Hingoli,Attempt To Murder,296,19.73,77.13
+Maharashtra,Jalgaon,Rape,485,21.37,75.31
+Maharashtra,Jalgaon,Dowry Deaths,115,21.37,75.31
+Maharashtra,Jalgaon,Counterfeiting,66,21.37,75.31
+Maharashtra,Jalgaon,Cheating,2505,21.37,75.31
+Maharashtra,Jalgaon,Riots,2825,21.37,75.31
+Maharashtra,Jalgaon,Auto Theft,1911,21.37,75.31
+Maharashtra,Jalgaon,Burglary,2925,21.37,75.31
+Maharashtra,Jalgaon,Kidnapping and Abduction Of Women and Girls,266,21.37,75.31
+Maharashtra,Jalgaon,Theft,8571,21.37,75.31
+Maharashtra,Jalgaon,Robbery,566,21.37,75.31
+Maharashtra,Jalgaon,Kidnapping & Abduction,338,21.37,75.31
+Maharashtra,Jalgaon,Dacoity,272,21.37,75.31
+Maharashtra,Jalgaon,Murder,1007,21.37,75.31
+Maharashtra,Jalgaon,Other Rape,485,21.37,75.31
+Maharashtra,Jalgaon,Attempt To Murder,636,21.37,75.31
+Maharashtra,Jalna,Rape,193,19.83,75.87
+Maharashtra,Jalna,Dowry Deaths,271,19.83,75.87
+Maharashtra,Jalna,Counterfeiting,16,19.83,75.87
+Maharashtra,Jalna,Cheating,892,19.83,75.87
+Maharashtra,Jalna,Riots,2110,19.83,75.87
+Maharashtra,Jalna,Auto Theft,1152,19.83,75.87
+Maharashtra,Jalna,Burglary,2254,19.83,75.87
+Maharashtra,Jalna,Kidnapping and Abduction Of Women and Girls,133,19.83,75.87
+Maharashtra,Jalna,Theft,4531,19.83,75.87
+Maharashtra,Jalna,Robbery,623,19.83,75.87
+Maharashtra,Jalna,Kidnapping & Abduction,182,19.83,75.87
+Maharashtra,Jalna,Dacoity,166,19.83,75.87
+Maharashtra,Jalna,Murder,594,19.83,75.87
+Maharashtra,Jalna,Other Rape,193,19.83,75.87
+Maharashtra,Jalna,Attempt To Murder,417,19.83,75.87
+Maharashtra,Kolhapur,Rape,348,16.67,74.24
+Maharashtra,Kolhapur,Dowry Deaths,245,16.67,74.24
+Maharashtra,Kolhapur,Counterfeiting,47,16.67,74.24
+Maharashtra,Kolhapur,Cheating,2470,16.67,74.24
+Maharashtra,Kolhapur,Riots,2521,16.67,74.24
+Maharashtra,Kolhapur,Auto Theft,3125,16.67,74.24
+Maharashtra,Kolhapur,Burglary,3294,16.67,74.24
+Maharashtra,Kolhapur,Kidnapping and Abduction Of Women and Girls,196,16.67,74.24
+Maharashtra,Kolhapur,Theft,8448,16.67,74.24
+Maharashtra,Kolhapur,Robbery,444,16.67,74.24
+Maharashtra,Kolhapur,Kidnapping & Abduction,301,16.67,74.24
+Maharashtra,Kolhapur,Dacoity,167,16.67,74.24
+Maharashtra,Kolhapur,Murder,719,16.67,74.24
+Maharashtra,Kolhapur,Other Rape,348,16.67,74.24
+Maharashtra,Kolhapur,Attempt To Murder,495,16.67,74.24
+Maharashtra,Latur,Rape,231,18.4,76.56
+Maharashtra,Latur,Dowry Deaths,387,18.4,76.56
+Maharashtra,Latur,Counterfeiting,32,18.4,76.56
+Maharashtra,Latur,Cheating,937,18.4,76.56
+Maharashtra,Latur,Riots,2518,18.4,76.56
+Maharashtra,Latur,Auto Theft,1450,18.4,76.56
+Maharashtra,Latur,Burglary,2456,18.4,76.56
+Maharashtra,Latur,Kidnapping and Abduction Of Women and Girls,300,18.4,76.56
+Maharashtra,Latur,Theft,4627,18.4,76.56
+Maharashtra,Latur,Robbery,500,18.4,76.56
+Maharashtra,Latur,Kidnapping & Abduction,302,18.4,76.56
+Maharashtra,Latur,Dacoity,137,18.4,76.56
+Maharashtra,Latur,Murder,718,18.4,76.56
+Maharashtra,Latur,Other Rape,231,18.4,76.56
+Maharashtra,Latur,Attempt To Murder,442,18.4,76.56
+Maharashtra,Mumbai,Rape,2193,19.12,72.85
+Maharashtra,Mumbai,Dowry Deaths,175,19.12,72.85
+Maharashtra,Mumbai,Counterfeiting,1312,19.12,72.85
+Maharashtra,Mumbai,Cheating,20679,19.12,72.85
+Maharashtra,Mumbai,Riots,3432,19.12,72.85
+Maharashtra,Mumbai,Auto Theft,44198,19.12,72.85
+Maharashtra,Mumbai,Burglary,34115,19.12,72.85
+Maharashtra,Mumbai,Kidnapping and Abduction Of Women and Girls,1328,19.12,72.85
+Maharashtra,Mumbai,Theft,161905,19.12,72.85
+Maharashtra,Mumbai,Robbery,5633,19.12,72.85
+Maharashtra,Mumbai,Kidnapping & Abduction,2183,19.12,72.85
+Maharashtra,Mumbai,Dacoity,460,19.12,72.85
+Maharashtra,Mumbai,Murder,2893,19.12,72.85
+Maharashtra,Mumbai,Other Rape,2193,19.12,72.85
+Maharashtra,Mumbai,Attempt To Murder,1821,19.12,72.85
+Maharashtra,Nagpur,Rape,1133,21.1,79.05
+Maharashtra,Nagpur,Dowry Deaths,159,21.1,79.05
+Maharashtra,Nagpur,Counterfeiting,329,21.1,79.05
+Maharashtra,Nagpur,Cheating,3863,21.1,79.05
+Maharashtra,Nagpur,Riots,4149,21.1,79.05
+Maharashtra,Nagpur,Auto Theft,12530,21.1,79.05
+Maharashtra,Nagpur,Burglary,15898,21.1,79.05
+Maharashtra,Nagpur,Kidnapping and Abduction Of Women and Girls,719,21.1,79.05
+Maharashtra,Nagpur,Theft,49846,21.1,79.05
+Maharashtra,Nagpur,Robbery,3854,21.1,79.05
+Maharashtra,Nagpur,Kidnapping & Abduction,948,21.1,79.05
+Maharashtra,Nagpur,Dacoity,374,21.1,79.05
+Maharashtra,Nagpur,Murder,2163,21.1,79.05
+Maharashtra,Nagpur,Other Rape,1133,21.1,79.05
+Maharashtra,Nagpur,Attempt To Murder,1182,21.1,79.05
+Maharashtra,Nanded,Rape,396,19.03,73.17
+Maharashtra,Nanded,Dowry Deaths,289,19.03,73.17
+Maharashtra,Nanded,Counterfeiting,40,19.03,73.17
+Maharashtra,Nanded,Cheating,1600,19.03,73.17
+Maharashtra,Nanded,Riots,3266,19.03,73.17
+Maharashtra,Nanded,Auto Theft,1473,19.03,73.17
+Maharashtra,Nanded,Burglary,4347,19.03,73.17
+Maharashtra,Nanded,Kidnapping and Abduction Of Women and Girls,348,19.03,73.17
+Maharashtra,Nanded,Theft,6291,19.03,73.17
+Maharashtra,Nanded,Robbery,907,19.03,73.17
+Maharashtra,Nanded,Kidnapping & Abduction,455,19.03,73.17
+Maharashtra,Nanded,Dacoity,278,19.03,73.17
+Maharashtra,Nanded,Murder,992,19.03,73.17
+Maharashtra,Nanded,Other Rape,396,19.03,73.17
+Maharashtra,Nanded,Attempt To Murder,918,19.03,73.17
+Maharashtra,Nandurbar,Rape,221,21.37,74.23
+Maharashtra,Nandurbar,Dowry Deaths,17,21.37,74.23
+Maharashtra,Nandurbar,Counterfeiting,20,21.37,74.23
+Maharashtra,Nandurbar,Cheating,422,21.37,74.23
+Maharashtra,Nandurbar,Riots,1089,21.37,74.23
+Maharashtra,Nandurbar,Auto Theft,485,21.37,74.23
+Maharashtra,Nandurbar,Burglary,865,21.37,74.23
+Maharashtra,Nandurbar,Kidnapping and Abduction Of Women and Girls,92,21.37,74.23
+Maharashtra,Nandurbar,Theft,2057,21.37,74.23
+Maharashtra,Nandurbar,Robbery,126,21.37,74.23
+Maharashtra,Nandurbar,Kidnapping & Abduction,110,21.37,74.23
+Maharashtra,Nandurbar,Dacoity,88,21.37,74.23
+Maharashtra,Nandurbar,Murder,427,21.37,74.23
+Maharashtra,Nandurbar,Other Rape,221,21.37,74.23
+Maharashtra,Nandurbar,Attempt To Murder,188,21.37,74.23
+Maharashtra,Nasik,Rape,746,20.02,73.69
+Maharashtra,Nasik,Dowry Deaths,131,20.02,73.69
+Maharashtra,Nasik,Counterfeiting,189,20.02,73.69
+Maharashtra,Nasik,Cheating,3041,20.02,73.69
+Maharashtra,Nasik,Riots,5842,20.02,73.69
+Maharashtra,Nasik,Auto Theft,8064,20.02,73.69
+Maharashtra,Nasik,Burglary,8077,20.02,73.69
+Maharashtra,Nasik,Kidnapping and Abduction Of Women and Girls,385,20.02,73.69
+Maharashtra,Nasik,Theft,20183,20.02,73.69
+Maharashtra,Nasik,Robbery,1353,20.02,73.69
+Maharashtra,Nasik,Kidnapping & Abduction,555,20.02,73.69
+Maharashtra,Nasik,Dacoity,481,20.02,73.69
+Maharashtra,Nasik,Murder,1463,20.02,73.69
+Maharashtra,Nasik,Other Rape,746,20.02,73.69
+Maharashtra,Nasik,Attempt To Murder,848,20.02,73.69
+Maharashtra,Navi Mumbai,Rape,260,19.15256945,72.93770339
+Maharashtra,Navi Mumbai,Dowry Deaths,54,19.15256945,72.93770339
+Maharashtra,Navi Mumbai,Counterfeiting,91,19.15256945,72.93770339
+Maharashtra,Navi Mumbai,Cheating,3013,19.15256945,72.93770339
+Maharashtra,Navi Mumbai,Riots,1449,19.15256945,72.93770339
+Maharashtra,Navi Mumbai,Auto Theft,7937,19.15256945,72.93770339
+Maharashtra,Navi Mumbai,Burglary,5493,19.15256945,72.93770339
+Maharashtra,Navi Mumbai,Kidnapping and Abduction Of Women and Girls,120,19.15256945,72.93770339
+Maharashtra,Navi Mumbai,Theft,16686,19.15256945,72.93770339
+Maharashtra,Navi Mumbai,Robbery,1673,19.15256945,72.93770339
+Maharashtra,Navi Mumbai,Kidnapping & Abduction,243,19.15256945,72.93770339
+Maharashtra,Navi Mumbai,Dacoity,200,19.15256945,72.93770339
+Maharashtra,Navi Mumbai,Murder,638,19.15256945,72.93770339
+Maharashtra,Navi Mumbai,Other Rape,260,19.15256945,72.93770339
+Maharashtra,Navi Mumbai,Attempt To Murder,302,19.15256945,72.93770339
+Maharashtra,Osmanabad,Rape,308,18.11,76.02
+Maharashtra,Osmanabad,Dowry Deaths,23,18.11,76.02
+Maharashtra,Osmanabad,Counterfeiting,4,18.11,76.02
+Maharashtra,Osmanabad,Cheating,1079,18.11,76.02
+Maharashtra,Osmanabad,Riots,1990,18.11,76.02
+Maharashtra,Osmanabad,Auto Theft,789,18.11,76.02
+Maharashtra,Osmanabad,Burglary,2248,18.11,76.02
+Maharashtra,Osmanabad,Kidnapping and Abduction Of Women and Girls,155,18.11,76.02
+Maharashtra,Osmanabad,Theft,4366,18.11,76.02
+Maharashtra,Osmanabad,Robbery,344,18.11,76.02
+Maharashtra,Osmanabad,Kidnapping & Abduction,211,18.11,76.02
+Maharashtra,Osmanabad,Dacoity,216,18.11,76.02
+Maharashtra,Osmanabad,Murder,547,18.11,76.02
+Maharashtra,Osmanabad,Other Rape,308,18.11,76.02
+Maharashtra,Osmanabad,Attempt To Murder,276,18.11,76.02
+Maharashtra,Parbhani,Rape,240,19.23,76.79
+Maharashtra,Parbhani,Dowry Deaths,80,19.23,76.79
+Maharashtra,Parbhani,Counterfeiting,18,19.23,76.79
+Maharashtra,Parbhani,Cheating,780,19.23,76.79
+Maharashtra,Parbhani,Riots,1777,19.23,76.79
+Maharashtra,Parbhani,Auto Theft,1035,19.23,76.79
+Maharashtra,Parbhani,Burglary,2481,19.23,76.79
+Maharashtra,Parbhani,Kidnapping and Abduction Of Women and Girls,141,19.23,76.79
+Maharashtra,Parbhani,Theft,3791,19.23,76.79
+Maharashtra,Parbhani,Robbery,636,19.23,76.79
+Maharashtra,Parbhani,Kidnapping & Abduction,246,19.23,76.79
+Maharashtra,Parbhani,Dacoity,197,19.23,76.79
+Maharashtra,Parbhani,Murder,587,19.23,76.79
+Maharashtra,Parbhani,Other Rape,240,19.23,76.79
+Maharashtra,Parbhani,Attempt To Murder,483,19.23,76.79
+Maharashtra,Pune,Rape,1532,18.53,73.8
+Maharashtra,Pune,Dowry Deaths,187,18.53,73.8
+Maharashtra,Pune,Counterfeiting,309,18.53,73.8
+Maharashtra,Pune,Cheating,8664,18.53,73.8
+Maharashtra,Pune,Riots,9882,18.53,73.8
+Maharashtra,Pune,Auto Theft,34181,18.53,73.8
+Maharashtra,Pune,Burglary,18993,18.53,73.8
+Maharashtra,Pune,Kidnapping and Abduction Of Women and Girls,1106,18.53,73.8
+Maharashtra,Pune,Theft,66751,18.53,73.8
+Maharashtra,Pune,Robbery,5027,18.53,73.8
+Maharashtra,Pune,Kidnapping & Abduction,1591,18.53,73.8
+Maharashtra,Pune,Dacoity,772,18.53,73.8
+Maharashtra,Pune,Murder,2967,18.53,73.8
+Maharashtra,Pune,Other Rape,1531,18.53,73.8
+Maharashtra,Pune,Attempt To Murder,1838,18.53,73.8
+Maharashtra,Raigad,Rape,253,18.33,72.95
+Maharashtra,Raigad,Dowry Deaths,56,18.33,72.95
+Maharashtra,Raigad,Counterfeiting,63,18.33,72.95
+Maharashtra,Raigad,Cheating,901,18.33,72.95
+Maharashtra,Raigad,Riots,1586,18.33,72.95
+Maharashtra,Raigad,Auto Theft,717,18.33,72.95
+Maharashtra,Raigad,Burglary,1902,18.33,72.95
+Maharashtra,Raigad,Kidnapping and Abduction Of Women and Girls,80,18.33,72.95
+Maharashtra,Raigad,Theft,3963,18.33,72.95
+Maharashtra,Raigad,Robbery,289,18.33,72.95
+Maharashtra,Raigad,Kidnapping & Abduction,124,18.33,72.95
+Maharashtra,Raigad,Dacoity,208,18.33,72.95
+Maharashtra,Raigad,Murder,536,18.33,72.95
+Maharashtra,Raigad,Other Rape,253,18.33,72.95
+Maharashtra,Raigad,Attempt To Murder,258,18.33,72.95
+Maharashtra,Ratnagiri,Rape,240,16.99,73.33
+Maharashtra,Ratnagiri,Dowry Deaths,9,16.99,73.33
+Maharashtra,Ratnagiri,Counterfeiting,47,16.99,73.33
+Maharashtra,Ratnagiri,Cheating,571,16.99,73.33
+Maharashtra,Ratnagiri,Riots,1003,16.99,73.33
+Maharashtra,Ratnagiri,Auto Theft,410,16.99,73.33
+Maharashtra,Ratnagiri,Burglary,1737,16.99,73.33
+Maharashtra,Ratnagiri,Kidnapping and Abduction Of Women and Girls,70,16.99,73.33
+Maharashtra,Ratnagiri,Theft,2700,16.99,73.33
+Maharashtra,Ratnagiri,Robbery,168,16.99,73.33
+Maharashtra,Ratnagiri,Kidnapping & Abduction,101,16.99,73.33
+Maharashtra,Ratnagiri,Dacoity,50,16.99,73.33
+Maharashtra,Ratnagiri,Murder,225,16.99,73.33
+Maharashtra,Ratnagiri,Other Rape,240,16.99,73.33
+Maharashtra,Ratnagiri,Attempt To Murder,100,16.99,73.33
+Maharashtra,Sangli,Rape,429,17.43,74.7
+Maharashtra,Sangli,Dowry Deaths,107,17.43,74.7
+Maharashtra,Sangli,Counterfeiting,64,17.43,74.7
+Maharashtra,Sangli,Cheating,1921,17.43,74.7
+Maharashtra,Sangli,Riots,1725,17.43,74.7
+Maharashtra,Sangli,Auto Theft,1940,17.43,74.7
+Maharashtra,Sangli,Burglary,2573,17.43,74.7
+Maharashtra,Sangli,Kidnapping and Abduction Of Women and Girls,148,17.43,74.7
+Maharashtra,Sangli,Theft,6439,17.43,74.7
+Maharashtra,Sangli,Robbery,316,17.43,74.7
+Maharashtra,Sangli,Kidnapping & Abduction,275,17.43,74.7
+Maharashtra,Sangli,Dacoity,117,17.43,74.7
+Maharashtra,Sangli,Murder,815,17.43,74.7
+Maharashtra,Sangli,Other Rape,429,17.43,74.7
+Maharashtra,Sangli,Attempt To Murder,335,17.43,74.7
+Maharashtra,Satara,Rape,370,17.69,74.03
+Maharashtra,Satara,Dowry Deaths,73,17.69,74.03
+Maharashtra,Satara,Counterfeiting,58,17.69,74.03
+Maharashtra,Satara,Cheating,1453,17.69,74.03
+Maharashtra,Satara,Riots,2114,17.69,74.03
+Maharashtra,Satara,Auto Theft,3026,17.69,74.03
+Maharashtra,Satara,Burglary,4140,17.69,74.03
+Maharashtra,Satara,Kidnapping and Abduction Of Women and Girls,234,17.69,74.03
+Maharashtra,Satara,Theft,9795,17.69,74.03
+Maharashtra,Satara,Robbery,898,17.69,74.03
+Maharashtra,Satara,Kidnapping & Abduction,327,17.69,74.03
+Maharashtra,Satara,Dacoity,279,17.69,74.03
+Maharashtra,Satara,Murder,728,17.69,74.03
+Maharashtra,Satara,Other Rape,369,17.69,74.03
+Maharashtra,Satara,Attempt To Murder,394,17.69,74.03
+Maharashtra,Sindhudurg,Rape,98,16.14416991,73.60991782
+Maharashtra,Sindhudurg,Dowry Deaths,10,16.14416991,73.60991782
+Maharashtra,Sindhudurg,Counterfeiting,19,16.14416991,73.60991782
+Maharashtra,Sindhudurg,Cheating,391,16.14416991,73.60991782
+Maharashtra,Sindhudurg,Riots,493,16.14416991,73.60991782
+Maharashtra,Sindhudurg,Auto Theft,217,16.14416991,73.60991782
+Maharashtra,Sindhudurg,Burglary,1128,16.14416991,73.60991782
+Maharashtra,Sindhudurg,Kidnapping and Abduction Of Women and Girls,42,16.14416991,73.60991782
+Maharashtra,Sindhudurg,Theft,1341,16.14416991,73.60991782
+Maharashtra,Sindhudurg,Robbery,93,16.14416991,73.60991782
+Maharashtra,Sindhudurg,Kidnapping & Abduction,60,16.14416991,73.60991782
+Maharashtra,Sindhudurg,Dacoity,25,16.14416991,73.60991782
+Maharashtra,Sindhudurg,Murder,154,16.14416991,73.60991782
+Maharashtra,Sindhudurg,Other Rape,98,16.14416991,73.60991782
+Maharashtra,Sindhudurg,Attempt To Murder,69,16.14416991,73.60991782
+Maharashtra,Solapur,Rape,818,17.2,75.9
+Maharashtra,Solapur,Dowry Deaths,91,17.2,75.9
+Maharashtra,Solapur,Counterfeiting,75,17.2,75.9
+Maharashtra,Solapur,Cheating,2074,17.2,75.9
+Maharashtra,Solapur,Riots,4014,17.2,75.9
+Maharashtra,Solapur,Auto Theft,3832,17.2,75.9
+Maharashtra,Solapur,Burglary,4888,17.2,75.9
+Maharashtra,Solapur,Kidnapping and Abduction Of Women and Girls,402,17.2,75.9
+Maharashtra,Solapur,Theft,11226,17.2,75.9
+Maharashtra,Solapur,Robbery,1199,17.2,75.9
+Maharashtra,Solapur,Kidnapping & Abduction,574,17.2,75.9
+Maharashtra,Solapur,Dacoity,411,17.2,75.9
+Maharashtra,Solapur,Murder,1338,17.2,75.9
+Maharashtra,Solapur,Other Rape,818,17.2,75.9
+Maharashtra,Solapur,Attempt To Murder,812,17.2,75.9
+Maharashtra,Thane,Rape,1533,19.18,72.98
+Maharashtra,Thane,Dowry Deaths,176,19.18,72.98
+Maharashtra,Thane,Counterfeiting,363,19.18,72.98
+Maharashtra,Thane,Cheating,9836,19.18,72.98
+Maharashtra,Thane,Riots,6706,19.18,72.98
+Maharashtra,Thane,Auto Theft,15921,19.18,72.98
+Maharashtra,Thane,Burglary,20126,19.18,72.98
+Maharashtra,Thane,Kidnapping and Abduction Of Women and Girls,972,19.18,72.98
+Maharashtra,Thane,Theft,38397,19.18,72.98
+Maharashtra,Thane,Robbery,4206,19.18,72.98
+Maharashtra,Thane,Kidnapping & Abduction,1558,19.18,72.98
+Maharashtra,Thane,Dacoity,794,19.18,72.98
+Maharashtra,Thane,Murder,3072,19.18,72.98
+Maharashtra,Thane,Other Rape,1533,19.18,72.98
+Maharashtra,Thane,Attempt To Murder,1449,19.18,72.98
+Maharashtra,Wardha,Rape,410,20.78,78.59
+Maharashtra,Wardha,Dowry Deaths,34,20.78,78.59
+Maharashtra,Wardha,Counterfeiting,48,20.78,78.59
+Maharashtra,Wardha,Cheating,612,20.78,78.59
+Maharashtra,Wardha,Riots,1268,20.78,78.59
+Maharashtra,Wardha,Auto Theft,849,20.78,78.59
+Maharashtra,Wardha,Burglary,3003,20.78,78.59
+Maharashtra,Wardha,Kidnapping and Abduction Of Women and Girls,255,20.78,78.59
+Maharashtra,Wardha,Theft,8058,20.78,78.59
+Maharashtra,Wardha,Robbery,449,20.78,78.59
+Maharashtra,Wardha,Kidnapping & Abduction,274,20.78,78.59
+Maharashtra,Wardha,Dacoity,72,20.78,78.59
+Maharashtra,Wardha,Murder,515,20.78,78.59
+Maharashtra,Wardha,Other Rape,410,20.78,78.59
+Maharashtra,Wardha,Attempt To Murder,346,20.78,78.59
+Maharashtra,Washim,Rape,217,20.13,77.13
+Maharashtra,Washim,Dowry Deaths,91,20.13,77.13
+Maharashtra,Washim,Counterfeiting,22,20.13,77.13
+Maharashtra,Washim,Cheating,341,20.13,77.13
+Maharashtra,Washim,Riots,1140,20.13,77.13
+Maharashtra,Washim,Auto Theft,654,20.13,77.13
+Maharashtra,Washim,Burglary,1349,20.13,77.13
+Maharashtra,Washim,Kidnapping and Abduction Of Women and Girls,180,20.13,77.13
+Maharashtra,Washim,Theft,4692,20.13,77.13
+Maharashtra,Washim,Robbery,302,20.13,77.13
+Maharashtra,Washim,Kidnapping & Abduction,205,20.13,77.13
+Maharashtra,Washim,Dacoity,87,20.13,77.13
+Maharashtra,Washim,Murder,359,20.13,77.13
+Maharashtra,Washim,Other Rape,217,20.13,77.13
+Maharashtra,Washim,Attempt To Murder,276,20.13,77.13
+Maharashtra,Yavatmal,Rape,631,20.4,78.12
+Maharashtra,Yavatmal,Dowry Deaths,126,20.4,78.12
+Maharashtra,Yavatmal,Counterfeiting,35,20.4,78.12
+Maharashtra,Yavatmal,Cheating,700,20.4,78.12
+Maharashtra,Yavatmal,Riots,1502,20.4,78.12
+Maharashtra,Yavatmal,Auto Theft,1561,20.4,78.12
+Maharashtra,Yavatmal,Burglary,3265,20.4,78.12
+Maharashtra,Yavatmal,Kidnapping and Abduction Of Women and Girls,454,20.4,78.12
+Maharashtra,Yavatmal,Theft,11297,20.4,78.12
+Maharashtra,Yavatmal,Robbery,675,20.4,78.12
+Maharashtra,Yavatmal,Kidnapping & Abduction,498,20.4,78.12
+Maharashtra,Yavatmal,Dacoity,77,20.4,78.12
+Maharashtra,Yavatmal,Murder,871,20.4,78.12
+Maharashtra,Yavatmal,Other Rape,631,20.4,78.12
+Maharashtra,Yavatmal,Attempt To Murder,725,20.4,78.12

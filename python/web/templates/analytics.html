@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row" style="margin-bottom:16px">
+  <select id="theme" style="max-width:130px"><option value="dark">Dark</option><option value="light">Light</option></select>
+  <button class="btn primary" id="regen">Regenerate</button>
+  <a class="btn" id="download" download style="text-decoration:none">Save image</a>
+  <span id="state" class="t-muted"></span>
+</div>
+<div class="charts">
+  <div class="card chart-list"><h2>Charts</h2><div id="list"></div></div>
+  <div class="card chart-view"><div id="view"><div class="empty">Loading charts...</div></div></div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/analytics.js') }}"></script>{% endblock %}

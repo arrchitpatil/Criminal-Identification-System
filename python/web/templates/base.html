@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title }} - Criminal Identification System</title>
+<link rel="icon" href="/assets/branding/logo_256.png">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+</head>
+<body class="has-bg page-{{ page }}" data-csrf="{{ csrf }}" data-role="{{ me.role }}" data-edit="{{ 1 if can_edit else 0 }}">
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><img src="/assets/branding/logo_256.png" alt=""><div><b>Criminal ID</b><span>Identification System</span></div></div>
+    <nav class="nav">
+      <a href="/" class="{{ 'active' if page=='dashboard' }}"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>Dashboard</a>
+      <a href="/records" class="{{ 'active' if page=='records' }}"><svg viewBox="0 0 24 24"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h8"/></svg>Criminal records</a>
+      <a href="/identify" class="{{ 'active' if page=='identify' }}"><svg viewBox="0 0 24 24"><path d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4"/><circle cx="12" cy="11" r="3.2"/><path d="M6.5 19c.8-3 3-4.2 5.5-4.2s4.7 1.2 5.5 4.2"/></svg>Identify face</a>
+      <a href="/analytics" class="{{ 'active' if page=='analytics' }}"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>Crime analytics</a>
+    </nav>
+    <div class="userbox">
+      <b>{{ me.username }}</b><small>{{ me.role|upper }}</small>
+      <form method="post" action="/logout" style="margin-top:12px"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn" style="width:100%">Sign out</button></form>
+    </div>
+  </aside>
+  <main>
+    <div class="page-head"><h1>{{ title }}</h1><p>{{ subtitle }}</p></div>
+    {% block content %}{% endblock %}
+  </main>
+</div>
+<div id="toasts"></div>
+<script src="{{ url_for('static', filename='js/common.js') }}"></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

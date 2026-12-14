@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign in - Criminal Identification System</title>
+<link rel="icon" href="/assets/branding/logo_256.png">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+</head>
+<body class="has-bg page-login">
+<div class="login-wrap">
+  <div class="login-brand">
+    <h1>CRIMINAL<br>IDENTIFICATION<br>SYSTEM</h1>
+    <p>Face recognition, record management and crime analytics for investigators.</p>
+  </div>
+  <form class="card login-card" method="post" autocomplete="on">
+    <img src="/assets/branding/logo_256.png" alt="">
+    <h2>Welcome back</h2><div class="t-muted">Sign in to continue</div>
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <label for="u">Username</label><input id="u" name="username" autofocus required autocomplete="username">
+    <label for="p">Password</label><input id="p" name="password" type="password" required autocomplete="current-password">
+    {% if error %}<div class="err" style="margin-top:12px;font-size:14px">{{ error }}</div>{% endif %}
+    <button class="btn primary" style="width:100%;margin-top:22px;padding:13px">Sign in</button>
+    <div class="t-muted" style="font-size:12px;margin-top:18px">Authorised personnel only. Activity is logged.</div>
+  </form>
+</div>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="split">
+  <div class="card">
+    <div class="tabs"><button class="tab on" data-tab="photo">Photo</button><button class="tab" data-tab="live">Live camera</button></div>
+    <div id="pane-photo">
+      <div class="drop" id="drop">Drop an image here or <a href="#" id="pick">choose a file</a><input type="file" id="file" accept="image/*" hidden></div>
+      <div class="stage" id="photoStage" style="margin-top:14px;display:none"><img id="preview" alt=""></div>
+      <div class="row" style="margin-top:14px"><button class="btn primary" id="run" disabled>Identify</button>
+        <label style="margin:0;text-transform:none;letter-spacing:0;font-size:14px"><input type="checkbox" id="log" checked> Log matches</label></div>
+    </div>
+    <div id="pane-live" hidden>
+      <div class="row" style="margin-bottom:12px"><select id="cams" style="max-width:260px"></select>
+        <button class="btn primary" id="start">Start camera</button><button class="btn danger" id="stop" disabled>Stop</button><span id="liveState" class="t-muted"></span></div>
+      <div class="stage"><video id="video" autoplay playsinline muted></video><canvas id="overlay"></canvas></div>
+      <div class="t-muted" style="font-size:12px;margin-top:10px">Frames are analysed on this computer only. Works with built-in webcams and phones (Continuity Camera).</div>
+    </div>
+  </div>
+  <div class="grid">
+    <div class="card"><h2>Result</h2><div id="banner" class="banner b-mute">Choose an image or start the camera</div><div id="details" class="t-muted" style="white-space:pre-line">Tip: use a clear, front-facing photo. Small faces (under ~60 px) are ignored. The database needs enrolled face photos (Criminal records → Enroll).</div></div>
+    <div class="card"><h2>Live matches</h2><table><thead><tr><th>TIME</th><th>PERSON</th><th>CASE</th><th>STATUS</th><th>MATCH</th></tr></thead><tbody id="events"></tbody></table><div class="empty" id="noEvents">No matches yet</div></div>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/identify.js') }}"></script>{% endblock %}

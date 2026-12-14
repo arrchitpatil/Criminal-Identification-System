@@ -1,0 +1,3 @@
+# Face recognition engine. Needs cmake to build on macOS/Linux (brew install cmake).
+# On Windows, if the build fails:  pip install dlib-bin
+dlib>=19.24

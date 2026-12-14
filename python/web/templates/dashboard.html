@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="grid kpis">
+  <div class="card kpi"><b id="k-total" style="color:var(--accent)">-</b><span>Records</span></div>
+  <div class="card kpi"><b id="k-wanted" style="color:var(--danger)">-</b><span>Wanted</span></div>
+  <div class="card kpi"><b id="k-custody" style="color:var(--warn)">-</b><span>In custody</span></div>
+  <div class="card kpi"><b id="k-faces" style="color:var(--accent2)">-</b><span>People with face data</span></div>
+  <div class="card kpi"><b id="k-sight" style="color:var(--violet)">-</b><span>Sightings (7 days)</span></div>
+</div>
+<div class="row" style="margin:18px 0">
+  <a class="btn primary" href="/identify" style="text-decoration:none">Identify a face</a>
+  <a class="btn" href="/records" style="text-decoration:none">Browse records</a>
+  <a class="btn" href="/analytics" style="text-decoration:none">View analytics</a>
+</div>
+<div class="grid two">
+  <div class="card"><h2>Recent sightings</h2><table><thead><tr><th>TIME</th><th>PERSON</th><th>CASE</th><th>MATCH</th></tr></thead><tbody id="recent"></tbody></table></div>
+  <div class="card"><h2>Recently added records</h2><table><thead><tr><th>CASE</th><th>NAME</th><th>CITY</th><th>STATUS</th></tr></thead><tbody id="latest"></tbody></table></div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>{% endblock %}
